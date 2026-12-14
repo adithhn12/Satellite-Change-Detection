@@ -1,0 +1,36 @@
+# Python / Virtual Environment
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large Model Weights & Local DB
+*.keras
+*.h5
+*.pt
+*.pth
+*.db
+*.sqlite3
+
+# Generated Runtime Static Assets
+backend/static/uploads/*
+backend/static/heatmaps/*
+backend/static/hotspots/*
+backend/static/reports/*
+!backend/static/uploads/.gitkeep
+!backend/static/heatmaps/.gitkeep
+!backend/static/hotspots/.gitkeep
+!backend/static/reports/.gitkeep
+
+# Frontend / Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
